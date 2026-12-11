@@ -2,7 +2,7 @@
 
 海外儿童研究硕士 | 500+ 小时一线教研经验 | 深度 AI 工具使用者与 Prompt 工程师
 
-> *"AI 教育产品最缺的不是更强的模型，而是有人愿意把教学结构写进流程和 Prompt 里。"*
+> *"AI 教育产品最缺的不是更强的模型，而是有人愿意把教学结构写进流程和 Prompt 里，把概念落实在业务里，跑好工具-使用者的最后一公里。"*
 
 🌐 **请先访问我的网页版视觉作品集：** [https://ccss67.github.io/Sasha67.github.io/](https://ccss67.github.io/Sasha67.github.io/)
 *(包含完整的排版、V2.0 UI 原型展示与产品方法论)*
@@ -13,11 +13,11 @@
 
 这里是网页版背后的底层机制推演、Prompt 架构与真实跑测记录：
 
-### 1. [english-practice](./english-practice) · AI 口语纠错与边界控制
+### 1. [ai-speaking-correction-interaction](./ai-speaking-correction-interaction) · AI 口语纠错与边界控制
 *   **核心机制**：四象限动态纠错（定义 AI 何时该打断/轻纠/沉默）。
 *   **实测与迭代**：记录了大模型在 15 轮对话后“上下文遗忘”的 Bad Case，并输出了 V2.0 短期记忆重置方案与学情监控架构。
 
-### 2. [ai-reading-sop](./ai-reading-sop) · 防伸手党阅读引导 SOP
+### 2. [ai-reading-guidance-sop](./ai-reading-guidance-sop) · 防伸手党阅读引导 SOP
 *   **核心机制**：拆骨架 - 语境猜词 - 精准查阅三步走强制交互。
 *   **实测与迭代**：通过底层 Prompt 约束将 AI 转化为“启发式教练”，并展示了真实初三/雅思学生的提效数据。
 
