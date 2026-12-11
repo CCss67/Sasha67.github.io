@@ -3,19 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sasha · 产品经理作品集</title>
+<title>Sasha · AI 教育产品经理作品集</title>
 <meta name="description" content="Sasha 的产品经理作品集：聚焦 AI 教育产品设计、教研效能提升与用户心理洞察。">
 <style>
+  /* CSS 完全保留你原来的，风格极其高级 */
   *,
   *::before,
   *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #f8fafc; /* 干净的极浅灰底色 */
+    --bg: #f8fafc;
     --card: #ffffff;
     --text: #0f172a;
     --muted: #64748b;
-    --accent: #1d4ed8; /* 专业的深蓝色 */
+    --accent: #1d4ed8;
     --accent-light: #eff6ff;
     --border: rgba(0, 0, 0, .08);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, .05), 0 4px 12px rgba(0, 0, 0, .03);
@@ -360,6 +361,21 @@
 
   .feature p { margin-top: 14px; color: #475569; font-size: 15.5px; max-width: 780px; line-height: 1.8; }
 
+  /* 图片容器样式 */
+  .image-container {
+    margin-top: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
   /* ---------- 页脚 ---------- */
   footer {
     border-top: 1px solid var(--border);
@@ -437,53 +453,54 @@
 
   <div class="grid">
 
-    <!-- 01 -->
+    <!-- 01：口语 -->
     <article class="card">
       <div class="card-head">
         <span class="num">01</span>
-        <h3>mbti-deeper <span class="sep">·</span> 对话式探索向导</h3>
+        <h3>AI 口语纠错机制 <span class="sep">·</span> 边界控制</h3>
       </div>
       <p class="desc">
-        一个基于大模型对话的深度探索工具。项目经历了 V1 到 V4 的四次迭代，通过多轮对话引导用户探索倾向，最终沉淀出<strong>场景化提问、混合态解析、防带偏机制</strong>等核心产品交互逻辑。
+        针对 AI 口语产品“过度纠错导致流失”的痛点，引入了“场景锚点 + 语义断裂”的双维度，设计了<strong>四象限动态纠错判定机制</strong>，定义 AI 何时该打断、何时该沉默。
       </p>
       <div class="insight">
         <span class="insight-label">产品思考</span>
-        <p>从“做测试”到“做体验”。这四次迭代的核心是<strong>“约束大模型的对话边界”</strong>与<strong>“降低用户认知负荷”</strong>——如何通过设计，让 AI 在不跑题的前提下，为用户提供有温度、深度的反馈。</p>
+        <p>语言学习的核心是“低压力的有效输出”。在对话中，AI 不能一味迎合，也不能频繁打断。我通过设计 Recast（重述）机制，让 AI 在提供正确输入的同时，保护用户的开口自信。</p>
       </div>
       <div class="tags">
-        <span class="tag">对话式交互</span>
-        <span class="tag">大模型约束</span>
-        <span class="tag">四次迭代</span>
-      </div>
-      <a class="card-link" href="https://github.com/CCss67/Sasha67.github.io/tree/main/mbti-deeper" target="_blank" rel="noopener noreferrer">
-        查看 README 文档 <span aria-hidden="true">→</span>
-      </a>
-    </article>
-
-    <!-- 02 -->
-    <article class="card">
-      <div class="card-head">
-        <span class="num">02</span>
-        <h3>english-practice <span class="sep">·</span> 英语口语陪练</h3>
-      </div>
-      <p class="desc">
-        针对语言学习痛点的 AI 练习工具。设计了“破冰-评估-场景对话-复盘”的完整学习闭环，并深度探索了 AI 交互时的<strong>四象限纠错判定机制</strong>，以平衡用户的开口压力与学习效果。
-      </p>
-      <div class="insight">
-        <span class="insight-label">产品思考</span>
-        <p>语言学习的核心是“低压力的有效输出”。在对话中，AI 不能一味迎合，也不能频繁打断。我通过设计场景锚点与 recast（重述）机制，让 AI 在提供正确输入的同时，保护用户的学习自信心。</p>
-      </div>
-      <div class="tags">
-        <span class="tag">学习闭环</span>
-        <span class="tag">纠错机制</span>
-        <span class="tag">语音交互</span>
+        <span class="tag">四象限判定</span>
+        <span class="tag">Prompt 约束</span>
+        <span class="tag">实测跑测</span>
       </div>
       <a class="card-link" href="https://github.com/CCss67/Sasha67.github.io/tree/main/english-practice" target="_blank" rel="noopener noreferrer">
         查看 README 文档 <span aria-hidden="true">→</span>
       </a>
     </article>
 
-    <!-- 03 -->
+    <!-- 02：阅读（补充在这里啦！） -->
+    <article class="card">
+      <div class="card-head">
+        <span class="num">02</span>
+        <h3>AI 阅读引导 <span class="sep">·</span> 分步 SOP 机制</h3>
+      </div>
+      <p class="desc">
+        针对学生过度依赖 AI 直接翻译的痛点，设计了“拆骨架 - 语境猜词 - 精准查阅”的<strong>三步走强制 SOP</strong>。通过底层 Prompt 将 AI 转化为“启发式教练”。
+      </p>
+      <div class="insight">
+        <span class="insight-label">产品思考</span>
+        <p>教培行业以前总是拼命教知识，但 AI 时代，产品最该做的是用机制去改变学生的习惯。刻意制造认知摩擦力，能有效培养真实的自主阅读能力。</p>
+      </div>
+      <div class="tags">
+        <span class="tag">防伸手党 SOP</span>
+        <span class="tag">启发式教学</span>
+        <span class="tag">词频分级</span>
+      </div>
+      <!-- 注意替换为你阅读仓库的链接 -->
+      <a class="card-link" href="https://github.com/CCss67/Sasha67.github.io" target="_blank" rel="noopener noreferrer">
+        查看 README 文档 <span aria-hidden="true">→</span>
+      </a>
+    </article>
+
+    <!-- 03：eplan -->
     <article class="card">
       <div class="card-head">
         <span class="num">03</span>
@@ -494,7 +511,7 @@
       </p>
       <div class="insight">
         <span class="insight-label">产品思考</span>
-        <p>教研工具的核心是“极致的提效”。通过拆解备课的底层流程，我用 AI 将碎片化的大纲转化为结构化、可复用的教案，覆盖了从构思到上课的完整链路，直接减少了教师的机械性工作。</p>
+        <p>教研工具的核心是“极致的提效”。通过拆解备课的底层流程，我用 AI 将碎片化的大纲转化为结构化、可复用的教案，覆盖了从构思到上课的完整链路。</p>
       </div>
       <div class="tags">
         <span class="tag">教研提效</span>
@@ -506,32 +523,10 @@
       </a>
     </article>
 
-    <!-- 04 -->
-    <article class="card">
-      <div class="card-head">
-        <span class="num">04</span>
-        <h3>英国硕士 DIY 选校导航 &amp; Offer 后指南</h3>
-      </div>
-      <p class="desc">
-        针对英国留学细分场景（选校 → 申请 → Offer 后）提供全流程内容导航与实用指南，把碎片化的留学信息整合为清晰可用的路径。
-      </p>
-      <div class="insight">
-        <span class="insight-label">产品思考</span>
-        <p>针对复杂的留学申请场景，核心是“信息结构化与路径导航”。把碎片化的信息整合成清晰的阶段和工具，降低用户的认知门槛，这也是教研做课程大纲架构的核心能力。</p>
-      </div>
-      <div class="tags">
-        <span class="tag">信息架构</span>
-        <span class="tag">内容导航</span>
-        <span class="tag">路径规划</span>
-      </div>
-      <a class="card-link" href="https://github.com/CCss67/Sasha67.github.io/tree/main/after-offer-in-uk" target="_blank" rel="noopener noreferrer">
-        查看 README 文档 <span aria-hidden="true">→</span>
-      </a>
-    </article>
-
   </div>
 </section>
 
+<!-- 方法论保留不变 -->
 <section class="wrap" id="method">
   <div class="section-head">
     <h2>产品方法论</h2>
@@ -562,26 +557,65 @@
   </div>
 </section>
 
+<!-- 高光展示区：把口语和阅读的实测数据、原型图全放进去 -->
 <section class="wrap" id="insight">
   <div class="section-head">
-    <h2>AI 学习产品的认识与市场分析</h2>
-    <p class="section-sub">调研 · 分析 · 机制设计与落地方案</p>
+    <h2>AI 学习产品的实测与迭代</h2>
+    <p class="section-sub">真实跑测 · Bad Case 分析 · V2.0 机制设计</p>
   </div>
 
-  <div class="feature">
-    <h3>《AI 口语纠错与互动机制设计》及竞品调研</h3>
+  <!-- 卡片 1：阅读 SOP 的实测（新增阅读高光） -->
+  <div class="feature" style="margin-bottom: 24px;">
+    <h3>阅读 SOP 实测：解决长难句与词典依赖</h3>
     <p>
-      深度调研了多邻国、豆包等主流 AI 学习产品，并结合一线教学中的用户洞察，独立输出了一套 AI 互动机制文档。文档定义了 AI 在对话中的“四象限”判定标准与 RAG 约束逻辑。AI 教育产品不仅要“能聊”，更要“懂教学”。产品经理需要把模糊的用户需求，转化为可落地的 AI 规则与 Prompt 约束。
+      在真实教学测试中，通过强制运行“三步走 SOP”，初三学生在一周后语法题正确率提升（解决了因不懂结构而瞎猜的问题）；雅思备考学生使用 1 天后，阅读速度大幅提升，摆脱了“遇生词必查”的词典依赖症。
     </p>
     <div class="tags" style="margin-top:20px;">
-      <span class="tag">竞品调研</span>
-      <span class="tag">四象限判定</span>
-      <span class="tag">Prompt 约束</span>
-      <span class="tag">技术落地</span>
+      <span class="tag">长难句拆解</span>
+      <span class="tag">防伸手党机制</span>
+      <span class="tag">真实教学反馈</span>
     </div>
-    <a class="card-link" href="https://github.com/CCss67/Sasha67.github.io/tree/main/ai-correction-boundary" target="_blank" rel="noopener noreferrer">
-      查看分析文档与方案 <span aria-hidden="true">→</span>
-    </a>
+    <!-- 【重要！】把阅读 SOP 的对话截图（找主谓宾、猜词那张）放在这里 -->
+    <div class="image-container">
+      <img src="reading-sop.png" alt="阅读 SOP 对话实测截图">
+    </div>
+  </div>
+
+  <!-- 卡片 2：口语长对话 Bad Case -->
+  <div class="feature" style="margin-bottom: 24px;">
+    <h3>口语实测发现：多轮对话的上下文遗忘与幻觉</h3>
+    <p>
+      在跑测中发现，超过 15 轮的对话会让大模型发生“上下文遗忘（Context Drift）”。不仅完全忘记了“四象限纠错”的 System Prompt 退化成无脑陪聊，甚至当用户输入错别字（tried）时，AI 竟然产生幻觉顺着错词夸奖。这促使我设计了后续的 V2.0 记忆重置方案。
+    </p>
+    <div class="tags" style="margin-top:20px;">
+      <span class="tag">Bad Case 捕捉</span>
+      <span class="tag">幻觉分析</span>
+      <span class="tag">长对话跑测</span>
+    </div>
+    
+    <!-- 【重要！】把你那长对话 Bad case 的截图放在这里 -->
+    <div class="image-container">
+      <img src="badcase.png" alt="多轮对话 Bad Case 截图">
+    </div>
+  </div>
+
+  <!-- 卡片 3：V2.0 原型图展示 -->
+  <div class="feature">
+    <h3>产品迭代方案（V2.0）：防逃逸监督与学情沉淀</h3>
+    <p>
+      为了解决上下文遗忘与学习偷懒问题，我设计了 <strong>“短期记忆重置（Rolling Summary）”</strong> 与 <strong>“逃逸意图识别软拦截”</strong> 机制。并将对话数据沉淀为可视化的“每日学情监控”，让产品从 To C 工具升级为包含监控、预警、建议的完整学习闭环。
+    </p>
+    <div class="tags" style="margin-top:20px;">
+      <span class="tag">记忆重置机制</span>
+      <span class="tag">学情看板原型</span>
+      <span class="tag">产品闭环</span>
+    </div>
+
+    <!-- 【重要！】把你做的那两张 UI 原型图放在这里 -->
+    <div class="image-container" style="margin-top: 30px;">
+      <img src="prototype-student.png" alt="V2.0 学生端原型图" style="margin-bottom: 16px;">
+      <img src="prototype-parent.png" alt="V2.0 家长端原型图">
+    </div>
   </div>
 </section>
 
